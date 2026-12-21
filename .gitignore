@@ -6,7 +6,7 @@
 
 # Logs
 *.log
-
+note.txt
 # Operating system files
 .DS_Store
 Thumbs.db
